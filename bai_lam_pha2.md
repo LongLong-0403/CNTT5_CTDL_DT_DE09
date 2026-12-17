@@ -5,7 +5,7 @@
 - **Lớp:*CNTT5*
 - **Link repository:*https://github.com/LongLong-0403/CNTT5_CTDL_DT_DE09*
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):*ChatGPT*
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:*https://chatgpt.com/share/6b236f8a-dce4-83ec-a0e4-69fa32167352*
 
 ## 4.6. Khách tiêm rời hàng chờ
 
